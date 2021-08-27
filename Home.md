@@ -1,4 +1,4 @@
-Welcome to the floOverFlowGP1 wiki!
+Welcome to the Flo-OverFlow wiki!
 
 Flo-Overflow, a Slack Overflow clone, is a social media application that allows users to publicly ask questions in text that can be viewed answered, and liked by other users.
 
