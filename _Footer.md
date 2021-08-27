@@ -1,6 +1,5 @@
 Flo-Overflow, a Slack Overflow clone, is a social media application that allows users to publicly ask questions in text that can be viewed answered, and liked by other users.
-
-Feature List
+[[https://github.com/Xalyume/floOverFlowGP1/wiki/MVP-Feature-List｜Feature List]]
 List of features needed for the minimum viable product, MVP
 
 User Stories and Acceptance Criteria
